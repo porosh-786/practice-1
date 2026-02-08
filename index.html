@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            gap: 10px;
+        }
+
+        .second-left-side {
+            display: flex;
+            gap: 5px;
+            margin-top: 5px;
+        }
+
+        .common {
+            border: 1px solid tomato;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .first {
+            width: 50%;
+            height: 200px;
+            background-color: plum;
+        }
+        .left-side{
+            width: 50%;
+            height: 200px;
+        }
+        .third, .four{
+            width: 50%;
+            height: 95px;
+        }
+        .second{
+            height: 95px;
+            background-color: burlywood;
+        }
+        .third{
+            background-color: seagreen;
+        }
+        .four{
+            background-color: yellowgreen;
+        }
+        @media screen and (max-width: 576px){
+            .container{
+                flex-direction: column;
+            }
+            .first{
+                width: 100%;
+            }
+            .second-left-side{
+                flex-direction: column;
+            }
+            .left-side{
+                width: 100%;
+            }
+            .second, .third, .four{
+                width: 100%;
+                height: 200px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <section class="container">
+        <div class="first common">1</div>
+        <div class="left-side">
+            <div class="second common">2</div>
+            <div class="second-left-side">
+                <div class="third common">3</div>
+                <div class="four common">4</div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
